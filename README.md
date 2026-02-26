@@ -37,7 +37,7 @@
 Локальный запуск (рекомендуется для разработки)
 1. Клонируйте репозиторий:
     ```bash
-    git clone <repo-url>
+    git clone https://github.com/MaxKryev/task-service
     cd task_service
 2. Установите зависимости через Poetry:
    ```bash
